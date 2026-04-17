@@ -1,1 +1,0 @@
-# AI_DDR_Generator
