@@ -1,0 +1,12 @@
+Merge the following two datasets:
+
+Inspection Data:
+{inspection}
+
+Thermal Data:
+{thermal}
+
+Rules:
+- Remove duplicates
+- Highlight conflicts
+- If missing → write "Not Available"

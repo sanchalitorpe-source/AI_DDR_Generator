@@ -1,0 +1,9 @@
+Extract structured observations from the following report:
+
+- Area
+- Issue
+- Severity clues
+- Mention if image is referenced
+
+INPUT:
+{input}

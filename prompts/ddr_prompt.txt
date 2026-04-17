@@ -1,0 +1,16 @@
+Generate a Detailed Diagnostic Report (DDR):
+
+DATA:
+{data}
+
+Structure:
+1. Property Issue Summary
+2. Area-wise Observations
+3. Probable Root Cause
+4. Severity Assessment (with reasoning)
+5. Recommended Actions
+6. Additional Notes
+7. Missing Information
+
+Use simple client-friendly language.
+Do NOT invent facts.
